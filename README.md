@@ -1,4 +1,4 @@
-## ⬇ [FIFA 98 - Windows-64Bit installer](https://github.com/taratornado/tara_tor/releases/download/FIFA/fifa98_install_windows64bit_1_1.zip)
+## ⬇ [FIFA 98 - Windows-64Bit installer (zip file)](https://github.com/taratornado/tara_tor/releases/download/FIFA/fifa98_install_windows64bit_1_1.zip)
 
 The download starts right away when you click the link above.
 
