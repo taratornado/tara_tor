@@ -6,7 +6,7 @@ The download starts right away when you click the link above.
 
 Don't use the green "Code" button: it only downloads this readme, not the installer.
 
-# tara_tor
+# README - FIFA 98 Windows-64Bit Installer
 FIFA 98 Install to run the game on Windows 11
 FIFA 98 – Road to the World Cup
 
