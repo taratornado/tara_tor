@@ -1,3 +1,6 @@
+## ⬇ [Download the installer](https://github.com/taratornado/tara_tor/releases)
+Open the link, scroll all the way down to **Assets** and click `fifa98_install_windows64bit_1_1.zip`. Don't use the green "Code" button: it only downloads this readme, not the installer.
+
 # tara_tor
 FIFA 98 Install to run the game on Windows 11
 FIFA 98 – Road to the World Cup
