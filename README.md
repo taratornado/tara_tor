@@ -1,5 +1,10 @@
-## ⬇ [Download the installer] (https://github.com/taratornado/tara_tor/releases/download/FIFA/fifa98_install_windows64bit_1_1.zip) (for other releases: https://github.com/taratornado/tara_tor/releases) - (
-Open the link, scroll all the way down to **Assets** and click `fifa98_install_windows64bit_1_1.zip`. Don't use the green "Code" button: it only downloads this readme, not the installer.
+## ⬇ [Download the installer (ZIP)](https://github.com/taratornado/tara_tor/releases/download/FIFA/fifa98_install_windows64bit_1_1.zip)
+
+The download starts right away when you click the link above.
+
+**Other versions:** open the [releases page](https://github.com/taratornado/tara_tor/releases), scroll all the way down to **Assets** and click the ZIP file.
+
+Don't use the green "Code" button: it only downloads this readme, not the installer.
 
 # tara_tor
 FIFA 98 Install to run the game on Windows 11
