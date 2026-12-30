@@ -1,4 +1,4 @@
-## ⬇ [Download the installer](https://github.com/taratornado/tara_tor/releases)
+## ⬇ [Download the installer] (https://github.com/taratornado/tara_tor/releases/download/FIFA/fifa98_install_windows64bit_1_1.zip) (for other releases: https://github.com/taratornado/tara_tor/releases) - (
 Open the link, scroll all the way down to **Assets** and click `fifa98_install_windows64bit_1_1.zip`. Don't use the green "Code" button: it only downloads this readme, not the installer.
 
 # tara_tor
