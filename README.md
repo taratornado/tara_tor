@@ -8,7 +8,7 @@ The download starts right away when you click the link above.
 
 Don't use the green "Code" button: it only downloads this readme, not the installer.
 
-# README - FIFA 98 - Road to World Cup  |  Installer 1.3.1 for Windows 10 / 11 (64-bit)
+# README - FIFA 98 - Road to World Cup  |  Installer 1.3.2 for Windows 10 / 11 (64-bit)
 ==========================================================================
 
 Tested on Windows 11 with an NVIDIA RTX 2070 SUPER and a 2560x1440 monitor. Other
@@ -20,6 +20,18 @@ WHAT YOU NEED
   The package does not contain any game files.
 - Windows 10 or 11, 64-bit, about 400 MB of free space
 - No internet: everything needed is in the package or part of Windows.
+
+NEW IN VERSION 1.3.2
+- The 1999 re-release (Europe, 6 languages) now works too. Before, it stopped with
+  "initmem - INSUFFICIENT MEMORY TO CONTINUE" because its FIFARTWC.EXE is built differently.
+  Tested: the German and the Italian CD from 1997 and this re-release.
+- Other editions: the installer and the graphics driver now search the game for the places
+  they need. If something is not found, the installer tells you and leaves it unchanged.
+  There is no guarantee that every edition works.
+- Replays (after goals and instant replay) run smoothly, without judder and without double
+  outlines around the players. The speed has not changed.
+- Sound in the intro: when the graphics driver switches the monitor to 60 Hz, it now waits
+  until the sound device is ready again. This mainly affects sound over HDMI or DisplayPort.
 
 NEW IN VERSION 1.3.1
 - Launcher: the choice between the original version and a modified version is described in
@@ -170,7 +182,7 @@ UNINSTALLING
   deletes the whole folder. Install this version into the same folder first.
 
 BACKGROUND (from analysing the CD)
-- Game: FIFARTWC.EXE (German edition), 32-bit, uses DirectDraw and WinMM joystick, and
+- Game: FIFARTWC.EXE (32-bit, 1997 and 1999 differ), uses DirectDraw and WinMM joystick, and
   loads 3dfx Glide 2.x (glide2x.dll) by itself when needed.
 - 3dfx is activated by the registry value "3D Card" (Voodoo / Voodoo Rush).
 - The command line option "-no3dx" turns 3D off (the launcher uses it when 3D is off).
@@ -241,4 +253,5 @@ MORE LAUNCHER OPTIONS ("Advanced settings...")
 - "Lock mouse" (default: off): parks the mouse in the corner of the screen. The game
   needs the mouse for its menus, so use this only as a last resort. The lock ends as
   soon as you leave the game window or quit the game.
+
 
