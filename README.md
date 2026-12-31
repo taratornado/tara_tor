@@ -1,6 +1,6 @@
 #  FIFA 98: Road to World Cup - Windows-64Bit Installer
 
-current release: ## ⬇ [fifa98_install_windows64bit_1_1.zip](https://github.com/taratornado/tara_tor/releases/download/FIFA/fifa98_install_windows64bit_1_1.zip)
+current release: ## ⬇ [fifa98_install_windows64bit_1_3_1.zip]([https://github.com/taratornado/tara_tor/releases/download/FIFA/fifa98_install_windows64bit_1_1.zip](https://github.com/taratornado/tara_tor/releases/download/FIFA/fifa98_install_windows64bit_1_3_1.zip))
 
 The download starts right away when you click the link above.
 
@@ -8,298 +8,237 @@ The download starts right away when you click the link above.
 
 Don't use the green "Code" button: it only downloads this readme, not the installer.
 
-# README - FIFA 98 Windows-64Bit Installer
-FIFA 98 Install to run the game on Windows 11
-FIFA 98 – Road to the World Cup
+# README - FIFA 98 - Road to World Cup  |  Installer 1.3.1 for Windows 10 / 11 (64-bit)
+==========================================================================
 
-Installer for Windows 10 / 11 (64-bit)
-
-Tested on Windows 11 with an NVIDIA RTX 2070 SUPER and a 2560×1440 monitor. Other graphics cards and Windows 10 have not been tested. If anything goes wrong, the log files can help (see below).
+Tested on Windows 11 with an NVIDIA RTX 2070 SUPER and a 2560x1440 monitor. Other
+graphics cards and Windows 10 have not been tested. If something goes wrong, the log
+files help (see below).
 
 WHAT YOU NEED
+- Your own FIFA 98 CD as an ISO file (or as a folder with the files from the CD).
+  The package does not contain any game files.
+- Windows 10 or 11, 64-bit, about 400 MB of free space
+- No internet: everything needed is in the package or part of Windows.
 
-Your own FIFA 98 CD as an ISO file (or as a folder containing the CD files). No game files are included in this package.
+NEW IN VERSION 1.3.1
+- Launcher: the choice between the original version and a modified version is described in
+  more detail. The game and the graphics driver have not changed.
 
-Windows 10 or 11, 64-bit, approximately 400 MB of free disk space.
+NEW IN VERSION 1.3
+- Smoother picture: the game now calculates 60 instead of 30 steps per second, exactly in
+  time with the frames. Before, the camera moved after one, two or three frames, which
+  looked jerky when it panned. The speed of the game is unchanged.
+- The monitor is set to 60 Hz while you play and set back afterwards (can be turned off
+  under "Advanced settings...").
+- Mods: in the launcher you can choose whether the original game or a mod starts.
 
-Internet access only for downloading dgVoodoo2 (3D acceleration).
+NEW IN VERSION 1.2.1
+- The Start menu shortcuts, the entry under "Apps" in Windows and the uninstaller use the
+  language you chose during installation (the names used to be German in every case).
+
+NEW IN VERSION 1.2
+- dgVoodoo2 and ReShade are no longer needed. The package comes with its own graphics
+  driver (glide2x.dll and ddraw.dll), which only uses the Direct3D 11 built into
+  Windows. Nothing is downloaded.
+- To update an older version, simply install over it (same folder). Saved games, key
+  assignments and settings are kept, the dgVoodoo2 and ReShade files are removed.
 
 INSTALLATION
-
-Extract the entire ZIP archive (do not run the installer directly from inside the ZIP).
-
-Double-click "Install FIFA 98.bat" (or "Install FIFA 98.vbs"). Only the Windows security prompt appears (administrator privileges are required and cannot be bypassed), followed by the installer window – no additional windows.
-The language can be changed in the top-right corner of the installer (default: English, alternatively German).
-
-Select the source (ISO file or folder), choose the destination folder, and click "Install".
-
-After installation, launch the game using the "FIFA 98" shortcut.
+1. Extract the whole ZIP (do not start it from inside the ZIP).
+2. Double-click "Install FIFA 98.bat" (or "Install FIFA 98.vbs"). Only the Windows
+   security prompt appears (administrator rights are required), then the installer
+   window - no other windows.
+   The language can be changed at the top right (default: English, or German).
+3. Choose the source (ISO file or folder), choose the target folder, click "Install".
+4. Then start the game with the "FIFA 98" shortcut.
 
 WHAT THE INSTALLER DOES
-
-Copies the game files from your CD into the destination folder. The original 16-bit setup program is not used because it does not run on 64-bit Windows.
-
-Downloads dgVoodoo2 (a free Glide wrapper) and places it in the game directory. It replaces the 3dfx Voodoo graphics card with Direct3D 11 provided by your graphics card.
-
-Sets the registry value HKLM\SOFTWARE\WOW6432Node\EA SPORTS\FIFA RTWC 98 to "3D Card" = "Voodoo". This is how the game detects the 3dfx card. The registry key is granted full access permissions for users because the game opens it with elevated permissions.
-
-Applies a small compatibility patch to YOUR copied FIFARTWC.EXE (backup: FIFARTWC.EXE.orig).
-Without this patch, the game crashes on PCs with large amounts of RAM with the error:
-"initmem - INSUFFICIENT MEMORY TO CONTINUE"
-The game reads the available memory as a signed number, which then becomes negative. The patch limits the reported value to 128 MB. This has nothing to do with copy protection.
-
-Fixes several issues the game has on modern PCs (FIFARTWC.EXE and EACSND.DLL, backups: *.orig).
-Each location is checked before modification. If the game's output does not match the expected pattern, the affected file remains unchanged and a warning is displayed:
-
-Pitch: Flickering stripes and dark wedges on the playing field.
-
-Sound: Audio dropouts (the sound data was written too shortly before playback).
-
-Frame rate: Stuttering (the graphics driver had to share a CPU core with the game).
-
-Pause menu: Mouse cursor trails and entries being highlighted twice.
-
-Mouse: Cursor size now matches the image size on the monitor.
-
-Videos: Black lines (the game interpreted fast PCs as extremely slow due to a numeric overflow and skipped every second line).
-
-Creates the HD folder: ReShade (https://reshade.me) and a custom shader upscale menus, text, and videos. Licenses: HD\LIZENZEN.txt.
-
-Grants write permissions to the game folder (options and save games are stored there).
-
-Builds the launcher (FIFA98-Start.exe) using the compiler already included in Windows and creates the shortcuts.
+- Copies the game files from your CD to the target folder. The old original 16-bit
+  setup is not used, it does not run on 64-bit Windows.
+- Copies the graphics driver to the game folder. glide2x.dll replaces the 3dfx Voodoo
+  card with Direct3D 11 on your graphics card and upscales menus, text and videos.
+  ddraw.dll displays the picture when 3D acceleration is turned off.
+  The source code is in Treiber\Quelltext, licenses: Treiber\LIZENZEN.txt.
+- Sets the registry value  HKLM\SOFTWARE\WOW6432Node\EA SPORTS\FIFA RTWC 98
+  "3D Card" = "Voodoo". This is how the game detects the 3dfx card. Users get full
+  access to this key because the game opens it with full rights.
+- Applies a small compatibility patch to YOUR copy of FIFARTWC.EXE (backup:
+  FIFARTWC.EXE.orig). Without it, the game stops on PCs with a lot of RAM with
+  "initmem - INSUFFICIENT MEMORY TO CONTINUE": it reads the free memory as a signed
+  number, which then becomes negative. The patch limits the reported value to 128 MB.
+  This has nothing to do with copy protection.
+- Fixes bugs the game has on today's PCs (FIFARTWC.EXE and EACSND.DLL, backups:
+  *.orig). Every location is checked first. If your edition of the game does not match,
+  the file concerned stays unchanged and a message appears:
+    Pitch        flickering stripes and dark wedges on the playing field
+    Sound        dropouts (the sound was written too shortly before playback)
+    Frame rate   stuttering (the graphics driver had to share a CPU core with the game)
+    Pause menu   trails of the mouse pointer, entries highlighted twice
+    Mouse        the pointer position now matches the size of the picture on the monitor
+    Videos       black lines (because of a number overflow, the game took fast PCs for
+                 very slow ones and left out every other line)
+- Gives the game folder write access (options and saved games are stored there).
+- Builds the launcher (FIFA98-Start.exe) with the compiler that is already part of
+  Windows, and creates shortcuts.
 
 THE LAUNCHER
+- "Play": mounts the ISO automatically (if one is entered), starts the game, and
+  unmounts the ISO again after the game.
+- There is nothing to set up: the best settings are active by default (fullscreen,
+  smooth 3D players, sharp text, videos without scanlines), adapted to your graphics
+  card. The main window shows whether this is still the case.
+- "Which version would you like to play?": original or mod, see the section MODS.
+- "Advanced settings...": separate window with all the options described further below.
+  "Restore best settings" resets everything.
+- "Set up controller and keys...": see the next section.
+
+MODS
+- IMPORTANT: I was not able to test modified versions and fan patches (mods) very much. A
+  mod may work without any problems, but errors or crashes are also possible. It is up to
+  the modder to make sure that their mod works with my version.
+- In the launcher, click "Modified version" and choose the folder of the mod, then "Play".
+  The mod must be extracted. Its folder contains folders such as COMMON, FEPACK, INGAME.
+- "Original version" is always selected when the launcher opens. The folder of the mod is
+  remembered.
+- Nothing is copied or overwritten: the game reads the files that exist in the mod
+  directly from its folder, and all others from the original. So do not delete or move
+  the folder of the mod while you use it.
+- Each mod has its own saved games and options (folder USER-Mods in the game folder). The
+  saved games of the original are not touched.
+- If the mod only contains English names and texts, the game starts in English with it.
+- Mods that come with their own FIFARTWC.EXE or DLL files: these files are not used.
+- Tested with "FIFA 98 Mod 2022-2023" by dLoad87. The mod is not part of the package.
+
+CONTROLLER AND KEYS
+- Defaults (Xbox gamepad / keyboard):
+    Pass / switch player          A                      S
+    Shoot / light tackle          B                      D
+    Cross / slide tackle          X                      A
+    Sprint                        RB                     W
+    Special move 1                LB                     Ctrl
+    Special move 2                LT                     Alt
+    Menu / pause                  Start                  Esc
+    Run                           D-pad, stick           Arrow keys
+    Extra button Q                Y                      Q
+    Extra button E                RT                     E
+  The game also knows Q and E as action keys.
+- A connected gamepad is detected automatically and set up like this. On gamepads that
+  are not Xbox gamepads the buttons may be in different places: simply change them.
+- To change: click "Change gamepad" (left) or "Change keyboard" (right), then the action
+  (e.g. "Sprint"), then press the new button or key. If it was already used for another
+  action, it is removed there ("not assigned"). Finally click "Save" or "Close without
+  saving".
+- To test: press a button on the gamepad, the matching action lights up green.
+- In the game, on the controller selection screen, press left or right to choose your
+  team. A keyboard is shown there because the launcher translates the gamepad into
+  keys. It is best to leave controller configuration 1 selected there.
+- The game detects further gamepads (players 2 to 4) by itself. Their buttons cannot be
+  changed in the launcher.
+- Changed keyboard keys apply to the whole game, including when typing names.
+
+IF SOMETHING DOES NOT WORK
+- Black screen or crash in 3D mode: in the launcher, under "Advanced settings...", first
+  turn off "Upscale menus and videos (HD)", then try windowed mode.
+- Message "OPEN FAILED ON ...:\common": there is an old INSTALL.DAT in the game folder.
+  Delete the file or run the installer again (it removes the file automatically).
+- The game asks for a CD in a CD drive when it starts. For this, the launcher mounts
+  your ISO as a virtual CD drive and writes a matching INSTALL.DAT before every start
+  (language + drive letter). The ISO must be entered in the launcher for this.
+  Starting FIFARTWC.EXE directly only works with the CD inserted, or with the ISO
+  already mounted plus a matching INSTALL.DAT.
+- Only software mode: check the 3D acceleration box in the launcher.
+- The gamepad does not respond in the game: on the controller selection screen, press
+  left or right until the keyboard is next to your team.
+
+LOG FILES (please include them when reporting problems)
+- %TEMP%\FIFA98-Installer.log  and, after the installation, FIFA98-Installer.log
+  in the game folder.
+- The log files of the launcher, the graphics driver and the game are listed under
+  "Troubleshooting" below.
+
+UNINSTALLING
+- Windows Settings > Apps > "FIFA 98 - Road to World Cup", or the shortcut
+  "Uninstall FIFA 98" in the Start menu. This also deletes saved games.
+- If you installed in German, the names are "FIFA 98 - Die WM-Qualifikation" and
+  "FIFA 98 deinstallieren".
+- Only files that belong to FIFA 98 are removed (list: FIFA98-Files.txt in the game
+  folder). Other files in the same folder are kept.
+- If the chosen target folder already contains other files, the installer uses the
+  subfolder "FIFA 98".
+- Installed with version 1.0? Then do NOT uninstall it directly: the old uninstaller
+  deletes the whole folder. Install this version into the same folder first.
+
+BACKGROUND (from analysing the CD)
+- Game: FIFARTWC.EXE (German edition), 32-bit, uses DirectDraw and WinMM joystick, and
+  loads 3dfx Glide 2.x (glide2x.dll) by itself when needed.
+- 3dfx is activated by the registry value "3D Card" (Voodoo / Voodoo Rush).
+- The command line option "-no3dx" turns 3D off (the launcher uses it when 3D is off).
+- The file AUDIO\PHRS\PHRS.PBK (about 50 MB) is copied directly from your ISO.
+
+
+TROUBLESHOOTING: BLACK SCREEN / FREEZES
+- These files are written to the game folder:
+    FIFA98-Start.log        what the launcher did (options, CD drive, start, end)
+    FIFA98-Grafik.log       messages of the graphics driver (card, resolution, errors)
+    FIFA98-Grafik2D.log     the same without 3D acceleration
+    FIFA98-Mod.log          files the game has read from the mod
+    FIFA98-Game-Debug.log   messages of the game itself (graphics and start-up steps)
+  In the launcher: "Advanced settings...", then "Open log files...".
+- Emergency: Ctrl+Alt+F12 closes the game immediately (as long as Windows still accepts
+  keys). If the game does not respond for 20 seconds, the launcher closes it.
+- According to the original README, the game blocks Alt-Tab in 3D mode. During a freeze
+  this can also block the Task Manager. With 3D acceleration turned off, the game starts
+  with -no3dx and without this block.
+- Try in this order: 1) HD off, 2) windowed mode on, 3) 3D off. After each step, look at
+  FIFA98-Start.log and FIFA98-Grafik.log.
+- Game keys (original README): ESC pause, F1-F7 cameras, F11 quit the game, F12 leave
+  the match, 1-8 screens/radar, T/Z details on/off.
+- FIFA98-Game-Debug.log is only written if "Debug log" is ticked in the launcher. Please
+  turn it on only for troubleshooting.
+- The game (1998) uses several threads that only work together safely on one processor
+  core. A memory dump showed all threads waiting for each other (deadlock). The option
+  "Keep the game threads on 1 CPU core" (default: on) therefore keeps the threads of the
+  game on one core. The graphics driver may use the other cores, otherwise the picture
+  stutters.
+
+
+PICTURE (launcher, "Advanced settings...")
+- "Keep 4:3 picture with black bars": on 16:9 there are black bars on the left and right,
+  the picture is not distorted. If it is not ticked, the picture is stretched to the
+  full width.
+- "Upscale menus and videos (HD)": default: on. Menus, text, the license screen and
+  videos only exist in 640x480 or 320x240. A small neural network on the graphics card
+  smooths edges and text. The score and messages shown over the match are smoothed too,
+  the 3D scene itself stays unchanged. Weaker cards automatically get a lighter network.
+  It cannot invent missing details, so the videos stay a little soft. Not active in
+  windowed mode, without 3D, or with a fixed 3D resolution that does not fit.
+  If there are problems (black picture, crash at the start), turn this off first.
+- "3D resolution" and "Anti-aliasing" are set to "Automatic". The launcher chooses by the
+  memory of the graphics card that drives the main screen:
+    4 GB or more   full monitor size, anti-aliasing 8x
+    2 GB or more   full monitor size, anti-aliasing 4x; 1280x960 on 4K monitors
+    less           as with 2 GB, anti-aliasing 2x (also for onboard graphics)
+  The players are really rendered in this resolution, not upscaled.
+  If the game does not run smoothly on a weak PC: choose "Original (640x480)" and "Off".
+- Real widescreen (16:9 with more of the pitch visible) is not possible with this game.
+- The launcher writes all these values to FIFA98-Grafik.ini before every start.
+- The game runs at 60 frames per second, as with a real 3dfx card. It is designed for
+  this rate.
+- "Set the monitor to 60 Hz while playing": default: on. On monitors with for example 100,
+  144 or 165 Hz, 60 frames cannot be spread evenly, so the picture jerks slightly. When
+  the game ends, Windows restores the previous refresh rate, even after a crash of the
+  game. Not used in windowed mode or without 3D.
+- Network and modem games still use 30 steps per second, so that all computers stay in
+  step.
+
+MORE LAUNCHER OPTIONS ("Advanced settings...")
+- "Force filtering for everything": default: off. It makes on-screen text blurry.
+- "CPU core": the game runs on exactly one core (automatic or your choice).
+- Fullscreen is always borderless, the Windows resolution is not changed (only the
+  refresh rate, see above).
+- The game also runs without 3D acceleration (software mode).
+- "Lock mouse" (default: off): parks the mouse in the corner of the screen. The game
+  needs the mouse for its menus, so use this only as a last resort. The lock ends as
+  soon as you leave the game window or quit the game.
 
-"Play": Automatically mounts the ISO (if specified), starts the game, and unmounts the ISO again after the game exits.
-
-No configuration is necessary: The best settings are enabled by default (fullscreen, smooth 3D models, sharp text, videos without lines), optimized for your graphics card. The main window shows whether these settings are still active.
-
-"Advanced Settings": Opens a separate window containing all the options described further below. "Restore Best Settings" resets everything to its defaults.
-
-"Configure Controller and Keys": See the next section.
-
-CONTROLLER AND KEYBOARD SETTINGS
-
-Default configuration (Xbox gamepad / keyboard):
-
-Action
-
-Gamepad
-
-Keyboard
-
-Pass / Switch player
-
-A
-
-S
-
-Shoot / Light tackle
-
-B
-
-D
-
-Cross / Slide tackle
-
-X
-
-A
-
-Sprint
-
-RB
-
-W
-
-Special move 1
-
-LB
-
-Ctrl
-
-Special move 2
-
-LT
-
-Alt
-
-Menu / Pause
-
-Start
-
-Esc
-
-Movement
-
-D-pad, stick
-
-Arrow keys
-
-Additional key Q
-
-Y
-
-Q
-
-Additional key E
-
-RT
-
-E
-
-The game also recognizes Q and E as action buttons.
-
-A connected gamepad is detected automatically and configured accordingly. With controllers other than Xbox gamepads, the button assignments may differ. Simply change them if necessary.
-
-To change the assignments, click "Change Gamepad" (left) or "Change Keyboard" (right), then select the action (e.g. "Sprint") and press the new button or key.
-If that button or key was already assigned to another action, it will be unassigned there ("not assigned").
-Finally, click "Save" or "Exit Without Saving".
-
-To test the configuration, press a button on the gamepad. The corresponding action will light up green.
-
-In the game's "Controller Selection" screen, press left or right to select your team. A keyboard is displayed there because the launcher translates gamepad inputs into keyboard inputs. It is best to leave "Config. 1" unchanged.
-
-Additional gamepads (players 2–4) are detected directly by the game. Their button assignments cannot be changed in the launcher.
-
-Remapped keyboard keys apply throughout the entire game, including when entering player names.
-
-TROUBLESHOOTING
-
-dgVoodoo2 download fails: Download the ZIP from https://dege.freeweb.hu/dgVoodoo2/, select it under "dgVoodoo2 ZIP" in the installer, and run the installation again.
-
-Black screen or crash in 3D mode: In the launcher, open "Advanced Settings", toggle the DirectDraw wrapper (on ↔ off), and try again.
-
-Error message "OPEN FAILED ON ...:\common": An old INSTALL.DAT file is located in the game folder. Delete it or run the installer again (it removes this file automatically).
-
-The game requests a CD in a CD drive ("Please insert the FIFA 98 CD"): The launcher mounts your ISO as a virtual CD drive and writes a suitable INSTALL.DAT before each launch (German language + drive letter).
-The ISO must therefore be specified in the launcher.
-Launching FIFARTWC.EXE directly only works with the original CD inserted or with the ISO already mounted and a matching INSTALL.DAT file.
-
-Software mode only: Check the 3D option in the launcher and run the installer again with the 3D option enabled.
-
-Gamepad does not respond in the game: On the "Controller Selection" screen, press left or right until the keyboard is displayed for your team.
-
-LOG FILES (PLEASE INCLUDE THESE WHEN REPORTING PROBLEMS)
-
-%TEMP%\FIFA98-Installer.log
-
-After installation: FIFA98-Installer.log in the game folder.
-
-UNINSTALLATION
-
-Windows Settings > Apps > "FIFA 98 – Road to the World Cup", or use the "Uninstall FIFA 98" shortcut in the Start Menu.
-
-This also deletes saved games.
-
-BACKGROUND (BASED ON ANALYSIS OF YOUR CD)
-
-Game executable: FIFARTWC.EXE (German version), 32-bit, uses DirectDraw and WinMM joystick support, and loads 3dfx Glide 2.x (glide2x.dll) dynamically when required.
-
-3dfx is activated through the registry value "3D Card" (Voodoo / Voodoo Rush).
-
-The command-line parameter -no3dx disables 3D (the launcher uses this when "3D Off" is selected).
-
-The file AUDIO\PHRS\PHRS.PBK (approximately 50 MB) is copied directly from your ISO.
-
-TROUBLESHOOTING: BLACK SCREEN / FREEZING
-
-The launcher creates the following files in the game folder:
-
-FIFA98-Start.log – Launcher activity (options, CD drive, game start, game exit).
-
-FIFA98-Game-Debug.log – Messages generated by the game itself (graphics/initialization steps).
-
-In the launcher, select "Advanced Settings", then "Open Log Files".
-
-Emergency exit: Press Ctrl+Alt+F12 to terminate the game immediately (as long as Windows still responds to keyboard input).
-If the game does not respond for 20 seconds, the launcher terminates it automatically.
-
-According to the original README, the game disables Alt-Tab in 3D mode. During a freeze, this may also block Task Manager.
-With the "3D Acceleration" option disabled, the game starts with -no3dx, without this restriction.
-
-Recommended troubleshooting sequence:
-
-Enable windowed mode.
-
-Toggle the DirectDraw wrapper.
-
-Disable 3D.
-
-After each step, check FIFA98-Start.log and FIFA98-Game-Debug.log.
-
-Original game controls (original README):
-
-ESC: Pause
-
-F1–F7: Camera views
-
-F11: Quit game
-
-F12: Leave match
-
-1–8: Screens/radar
-
-T/Z: Toggle details on/off
-
-FIFA98-Game-Debug.log is only generated when "Diagnostic Log" is enabled in the launcher. Please enable this only for troubleshooting.
-
-The 1998 game uses its own threads, which can only work together reliably when running on a single CPU core.
-A memory dump showed that all threads were waiting for one another (deadlock).
-Therefore, the "Keep Game Threads on One CPU Core" option (enabled by default) keeps the game's threads on a single core.
-The graphics driver is free to use the remaining cores; otherwise, the image may stutter.
-
-IMAGE AND SOUND (LAUNCHER, "ADVANCED SETTINGS")
-
-"4:3 Image with Black Bars": On 16:9 monitors, black bars appear on the left and right. The image is not distorted. Without this option, the image is stretched to fill the entire width.
-
-"Upscale Menus and Videos (HD)": Enabled by default.
-Menus, text, the license screen, and videos are available only in 640×480 or 320×240 resolution.
-A small neural network running on your graphics card smooths edges and text.
-Save-game screens and messages displayed over the gameplay are also smoothed; the actual 3D scene remains unchanged.
-Less powerful graphics cards automatically use a more lightweight network.
-The process cannot invent missing details, so videos will remain somewhat soft.
-This option is not active in windowed mode, without 3D acceleration, or when a fixed 3D resolution that does not match the configuration is selected.
-If problems occur (black screen or crash during startup), disable this option first.
-
-"3D Resolution" and "Anti-Aliasing" are set to "Automatic".
-The launcher selects the settings based on the memory of the graphics card driving the primary monitor:
-
-4 GB or more: Full monitor resolution, 8x anti-aliasing.
-
-2 GB or more: Full monitor resolution, 4x anti-aliasing; 1280×960 on 4K monitors.
-
-Below 2 GB: Same as above, but with 2x anti-aliasing (including integrated graphics).
-
-The 3D models are actually rendered at this resolution, not merely upscaled.
-If performance is poor on a less powerful PC, select "Original (640×480)" and "Off".
-
-True widescreen (16:9 with additional visible content) is not possible with this game.
-
-"Hide 3dfx Logo": Sets 3DfxWatermark = false.
-
-All these values are written to dgVoodoo.conf by the launcher before every game start.
-The log (FIFA98-Start.log) shows which settings were detected.
-
-ADDITIONAL LAUNCHER OPTIONS ("ADVANCED SETTINGS")
-
-"Emulate Voodoo Direct Frame Buffer Access" (ForceEmulatingTruePCIAccess):
-Default: Off.
-No longer required because the game now uses regular Glide functions.
-
-"Force Filtering for Everything": Default: Off.
-Otherwise, overlaid text may appear blurry.
-
-"Emulated 3dfx Card": Voodoo 2 / Voodoo 1 / Voodoo Rush.
-This selection does not affect the halftime menu. Voodoo 2 is the default.
-
-"CPU Core": The game runs on exactly one core (automatic selection or manual core selection).
-
-Borderless/true fullscreen, V-Sync, texture smoothing, and 2D smoothing: see the launcher menu.
-
-The game also runs reliably without 3D acceleration (software rendering mode).
-
-"Lock Mouse" (default: Off): Keeps the mouse cursor in the corner of the screen.
-However, the game needs the mouse for its menus, so only use this as a last resort.
-The lock is released as soon as you leave the game window or exit the game.
