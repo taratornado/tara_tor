@@ -1,6 +1,6 @@
 #  FIFA 98: Road to World Cup - Windows-64Bit Installer
 
-## ⬇ current release: [fifa98_install_windows64bit_1_3_2.zip]([https://github.com/taratornado/tara_tor/releases/download/FIFA/fifa98_install_windows64bit_1_3_1.zip](https://github.com/taratornado/tara_tor/releases/download/FIFA/fifa98_install_windows64bit_1_3_2.zip))
+## ⬇ current release: [fifa98_install_windows64bit_1_3_2.zip]([https://github.com/taratornado/tara_tor/releases/download/FIFA/fifa98_install_windows64bit_1_3_1.zip]
 The download starts right away when you click the link above.
 
 **Other versions:** open the [releases page](https://github.com/taratornado/tara_tor/releases), scroll all the way down to **Assets** and click the ZIP file.
